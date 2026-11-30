@@ -1,0 +1,23 @@
+header {
+  border: 2px solid #2b6cb0;
+  background-color: #ebf8ff;
+  padding: 15px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+}
+
+.router-outlet {
+  border: 2px solid #2f855a;
+  padding: 20px;
+  margin-bottom: 15px;
+  border-radius: 6px;
+  min-height: 200px;
+}
+
+footer {
+  border: 2px solid #c53030;
+  background-color: #fff5f5;
+  padding: 10px 15px;
+  border-radius: 6px;
+  text-align: left;
+}

@@ -1,0 +1,43 @@
+<div class="add-container">
+  <div>
+    <a [routerLink]="['/list']">&laquo; Back</a>
+  </div>
+
+  <h2>Dodaj nową osobę</h2>
+
+  <form (ngSubmit)="save()">
+    <div>
+      <label for="firstName">Imię:</label>
+      <input id="firstName" name="firstName" type="text" [(ngModel)]="person.firstName">
+    </div>
+
+    <div>
+      <label for="lastName">Nazwisko:</label>
+      <input id="lastName" name="lastName" type="text" [(ngModel)]="person.lastName">
+    </div>
+
+    <div>
+      <label for="age">Wiek:</label>
+      <input id="age" name="age" type="number" [(ngModel)]="person.age">
+    </div>
+
+    <h3>Adres</h3>
+
+    <div>
+      <label for="city">Miasto:</label>
+      <input id="city" name="city" type="text" [(ngModel)]="person.address!.city">
+    </div>
+
+    <div>
+      <label for="street">Ulica:</label>
+      <input id="street" name="street" type="text" [(ngModel)]="person.address!.street">
+    </div>
+
+    <div>
+      <label for="postCode">Kod pocztowy:</label>
+      <input id="postCode" name="postCode" type="text" [(ngModel)]="person.address!.postCode">
+    </div>
+
+    <button type="submit">Zapisz</button>
+  </form>
+</div>
