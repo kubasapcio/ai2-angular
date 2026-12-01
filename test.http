@@ -1,0 +1,34 @@
+###Pobranie elementów
+GET http://localhost:45769/todos
+
+###Pobranie jednego elementu
+GET http://localhost:45769/todos/1
+
+###Dodanie
+POST http://localhost:45769/todos
+Content-Type: application/json
+
+{
+  "title": "Dodanie",
+  "completed": false
+}
+
+###Aktualizacja 
+PATCH http://localhost:45769/todos/1
+Content-Type: application/json
+
+{
+  "completed": true
+}
+
+###Usunięcie
+DELETE http://localhost:45769/todos/EQoempmfXmA
+
+### aktualizacja elementu
+PUT http://localhost:45769/todos/1
+Content-Type: application/json
+
+{
+  "title": "Zaktualizowany tytułu",
+  "completed": "archived"
+}

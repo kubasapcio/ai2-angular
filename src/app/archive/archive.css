@@ -1,0 +1,43 @@
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.task {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 10px 16px;
+  border: 1px solid #333;
+  background-color: #fff;
+}
+
+.task .title {
+  flex: 1;
+}
+
+.task .deadline span {
+  background-color: #ffa500;
+  color: #000;
+  padding: 4px 10px;
+  border-radius: 10px;
+  font-size: 0.85rem;
+}
+
+.task .actions button {
+  padding: 6px 12px;
+  background-color: #c62828;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+}
+
+.task .actions button:hover {
+  background-color: #8e0000;
+}

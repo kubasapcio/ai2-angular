@@ -1,0 +1,43 @@
+{
+  "todos": [
+    {
+      "title": "Zaktualizowany tytułu",
+      "completed": "archived",
+      "id": "1"
+    },
+    {
+      "id": "2",
+      "title": "Hello Again World",
+      "deadline": "2000-01-01",
+      "completed": true,
+      "archived": true
+    },
+    {
+      "title": "Dodanie",
+      "completed": false,
+      "id": "TEFHUcO-8-E"
+    },
+    {
+      "title": "Zadanie 2",
+      "deadline": "2026-11-30",
+      "completed": false,
+      "archived": false,
+      "id": "EAPsycQQQHw"
+    },
+    {
+      "title": "Zadanie 3",
+      "deadline": "2000-01-01",
+      "completed": true,
+      "archived": true,
+      "id": "LDN6IrRTPnY"
+    },
+    {
+      "title": "zadanie",
+      "deadline": "2026-12-01",
+      "completed": true,
+      "archived": true,
+      "id": "TJuKTLcliT4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
